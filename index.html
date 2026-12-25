@@ -1,267 +1,34 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>José Á. Islas, Ph.D. | Applied Probability & Optimal Stopping</title><meta name="description" content="José Á. Islas, Ph.D. — mathematics researcher at Universidad Autónoma de Sinaloa. Applied probability, optimal stopping, secretary problems, stochastic optimization and research publications."><meta name="author" content="José Á. Islas"><link rel="canonical" href="https://joseaia.github.io/"><style>
+@charset "UTF-8";
+:root{color-scheme:light;--ink:#142c39;--navy:#0c2737;--body:#344e58;--muted:#557079;--teal:#0d766d;--mint:#7ddbc8;--paper:#f8faf9;--line:#dbe5e1;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#064f47}a:focus-visible{outline:3px solid #49ab98;outline-offset:4px;border-radius:3px}button{font:inherit}p{margin:0 0 15px}h1,h2{font-family:Georgia,Cambria,"Times New Roman",serif;font-weight:400;letter-spacing:-.037em;line-height:1.12;margin:0}h3{font-size:1.05rem;line-height:1.45;letter-spacing:-.012em;margin:0 0 8px;font-weight:650}header.site-header{background:rgba(255,255,255,.98);border-bottom:1px solid var(--line)}nav{max-width:1220px;margin:auto;padding:19px 38px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}.brand{font:600 21px Georgia,serif;color:var(--ink);text-decoration:none;letter-spacing:-.025em}.navlinks{display:flex;flex-wrap:wrap;align-items:center;gap:26px}.navlinks a{font-size:13px;font-weight:600;text-decoration:none;color:var(--body)}.navlinks a:hover{color:var(--teal)}.navlinks a:last-child{border:1px solid #aac6bf;border-radius:6px;padding:7px 14px;color:var(--teal)}
+main{max-width:1220px;margin:auto;padding:34px 38px 0}.hero{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:44px;align-items:center;padding:57px 57px 52px;border-radius:13px;color:#e5f0ef;background:radial-gradient(ellipse at 86% 15%,#1a4b52 0,transparent 49%),linear-gradient(110deg,#0d293a,#123946);box-shadow:0 13px 34px rgba(16,48,55,.11)}.hero:before{position:absolute;z-index:-1;content:"";inset:0;opacity:.16;background:repeating-linear-gradient(90deg,transparent 0 49px,rgba(181,232,219,.19) 49px 50px),repeating-linear-gradient(0deg,transparent 0 49px,rgba(181,232,219,.19) 49px 50px);mask-image:linear-gradient(90deg,transparent 15%,black 94%)}.affiliation{font-size:.8rem;font-weight:650;color:var(--mint);letter-spacing:.095em;text-transform:uppercase;margin:0 0 13px}.hero h1{font-size:clamp(2.95rem,6vw,5rem);color:white;margin-bottom:12px;white-space:normal}.lead{font-size:1.25rem;font-weight:450;color:#b3e7db;margin-bottom:22px;letter-spacing:-.018em}.hero-text>p:not(.affiliation):not(.lead){max-width:640px;font-size:1rem;line-height:1.65;color:#d9e5e4}.hero a{color:var(--mint)}.hero a:hover{color:white}.profile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid rgba(170,220,210,.25);border-radius:10px;background:rgba(6,27,37,.44);padding:25px 20px 23px;text-align:center;min-width:0}.profile figure{margin:0 0 15px;max-width:194px;width:100%}.profile img{display:block;width:100%;height:auto;aspect-ratio:245/205;object-fit:contain;background:#193742;border:1px solid rgba(255,255,255,.18);border-radius:7px}.profile figcaption{font-size:12px;color:#a9c6c6;padding-top:9px}.profile strong{font-size:15px;color:#f2fbf9;font-weight:600;line-height:1.45}.profile .profile-meta{font-size:13px;color:#bcd1d2;line-height:1.5;margin:6px 0 13px}.profile .profile-rule{width:55px;border:0;border-top:1px solid #5c8e8d;margin:7px 0 13px}.profile a{font-size:13px;word-break:break-word}.actions,.quicklinks,.contactlinks,.paperlinks{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}.actions{margin:25px 0 17px}.actions a{border-radius:6px;padding:11px 18px;font-size:14px;text-decoration:none;font-weight:650;display:inline-block}.actions .primary{background:#8bdccb;color:#0b3339}.actions .primary:hover{background:#a5e9d9;color:#0b3339}.actions .secondary{border:1px solid #689593;color:#edf9f5}.actions .secondary:hover{background:#234e58}.quicklinks{gap:17px;font-size:13px}.quicklinks a{color:#c2ded9}
+.section{padding:55px 0 44px;border-bottom:1px solid var(--line);scroll-margin-top:20px}.section h2{font-size:clamp(2rem,3.4vw,2.7rem);margin:0 0 22px;color:var(--ink)}.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:19px}.section-heading h2{margin:0}.section-heading p{margin:0;color:var(--muted);font-size:14px}.areas,.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px}.areas>div,.projects>article{position:relative;background:white;border:1px solid var(--line);border-radius:9px;padding:23px 24px;min-width:0}.areas>div:before{content:"";position:absolute;height:3px;width:34px;top:0;left:24px;background:#389789;border-radius:0 0 3px 3px}.areas h3{font-size:1.06rem;margin:4px 0 9px}.areas p,.projects p{color:var(--body);font-size:14.5px;margin:0;line-height:1.65}.feature{display:flex;align-items:center;gap:30px;flex-wrap:wrap;background:#e6f4f0;border:1px solid #d0e7df;border-radius:9px;padding:24px 28px;margin-top:20px}.feature .equation{font-family:Georgia,serif;white-space:nowrap;font-size:clamp(1.27rem,2.4vw,1.8rem);color:#0b554e;letter-spacing:-.015em;flex:0 0 auto}.feature .featured-copy{flex:1;min-width:230px}.feature p{margin:0 0 4px;font-size:14px;color:#304c53}.feature a{font-size:13px;font-weight:600}.paper{display:grid;grid-template-columns:85px minmax(0,1fr);gap:10px;padding:22px 23px;border:1px solid var(--line);background:white;border-radius:7px;margin:0 0 11px;transition:border-color .15s ease}.paper:hover{border-color:#b0ccc4}.paper:last-child{margin-bottom:0}.year{color:var(--teal);font:600 15px/1.8 system-ui,sans-serif;font-variant-numeric:tabular-nums;align-self:start}.paper h3{font:500 1.26rem/1.4 Georgia,serif;letter-spacing:-.02em;margin:0 0 5px}.paper h3 a{color:#183f48;text-decoration:none}.paper h3 a:hover{color:var(--teal);text-decoration:underline}.authors,.venue{font-size:14px;color:var(--muted);margin:0}.venue{font-style:italic}.paperlinks{font-size:12px;margin-top:11px;gap:8px}.paperlinks a{font-weight:650;text-decoration:none;border:1px solid #d1e4df;background:#f3faf8;border-radius:4px;padding:3px 9px}.paperlinks a:hover{background:#e3f4ee}.projects{grid-template-columns:repeat(2,minmax(0,1fr))}.projects>article{border-top:3px solid #2c8a80;padding:26px}.projects h3{font:500 1.43rem/1.35 Georgia,serif}.projects h3 a{color:#143c44;text-decoration:none}.projects p{margin-bottom:16px}.projects article>a{font-size:13px;font-weight:650}.education{margin:0;background:white;border:1px solid var(--line);border-radius:9px;padding:8px 22px}.education>div{display:grid;grid-template-columns:85px 1fr;gap:10px;padding:17px 0;border-bottom:1px solid var(--line)}.education>div:last-child{border-bottom:0}.education dt{font-weight:650;color:var(--teal);font-size:14px}.education dd{margin:0;color:var(--body);font-size:14px}.education dd strong{font-size:16px;color:var(--ink)}.contactlinks{font-size:14px;gap:10px 18px;overflow-wrap:anywhere}.contactlinks a{font-weight:600}#contact{border:0;margin-bottom:24px}#contact .contactlinks a:first-child{background:#e6f4ef;border:1px solid #d0e6dd;padding:9px 13px;border-radius:6px;text-decoration:none}.footer{max-width:1220px;margin:auto;border-top:1px solid var(--line);padding:21px 38px 30px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted)}.subpage{padding-top:50px}.subpage>h1,.subpage .section>h1{margin-bottom:18px;font-size:clamp(2.6rem,5vw,4rem);color:var(--ink)}.subpage .section:first-of-type{padding-top:28px}.skip{position:absolute;left:-9999px;top:auto}.skip:focus{left:12px;top:12px;background:white;padding:10px;z-index:10}
+@media(max-width:900px){nav,main{padding-left:26px;padding-right:26px}.hero{grid-template-columns:minmax(0,1fr) 224px;gap:26px;padding:39px 32px}.profile{padding:20px 14px}.areas{gap:12px}.areas>div{padding:19px}.areas>div:before{left:19px}.hero h1{font-size:clamp(2.6rem,5.5vw,4.4rem)}}
+@media(max-width:680px){nav{padding:14px 18px;gap:12px}.navlinks{gap:10px 14px}.navlinks a{font-size:12px}.navlinks a:last-child{padding:4px 8px}main{padding:17px 15px 0}.hero{border-radius:9px;display:flex;flex-direction:column;align-items:stretch;padding:28px 23px;gap:24px}.hero h1{font-size:clamp(2.4rem,9vw,3.8rem)}.affiliation{letter-spacing:.045em;font-size:11.5px}.lead{font-size:1.1rem;margin-bottom:16px}.hero-text>p:not(.affiliation):not(.lead){font-size:14.5px}.profile{display:grid;grid-template-columns:100px minmax(0,1fr);gap:4px 14px;text-align:left;padding:13px 14px;align-items:start}.profile figure{grid-row:1/6;margin:0}.profile figcaption{display:none}.profile .profile-meta{margin:0;font-size:12px}.profile .profile-rule{display:none}.profile strong{font-size:14px}.profile a{font-size:12px}.actions{margin:20px 0 16px}.quicklinks{gap:13px}.section{padding:33px 0 29px}.section h2{margin-bottom:17px}.section-heading{display:block;margin-bottom:15px}.section-heading h2{margin-bottom:5px}.areas,.projects{grid-template-columns:1fr;gap:11px}.areas>div,.projects>article{padding:19px}.feature{gap:11px;padding:19px}.feature .featured-copy{min-width:0;flex-basis:100%}.paper{grid-template-columns:42px 1fr;gap:8px;padding:16px 12px}.paper h3{font-size:1.13rem}.year{font-size:12px}.venue,.authors{font-size:13px}.education{padding:4px 13px}.education>div{grid-template-columns:48px 1fr}.footer{padding:18px 15px}.subpage{padding-top:25px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}@media print{nav,.actions,.footer{display:none}.hero{color:#111;background:white;box-shadow:none;border:1px solid #ccc}.hero h1,.hero .lead,.hero p,.hero a,.hero-text>p:not(.affiliation):not(.lead),.profile strong,.profile .profile-meta,.profile a,.profile figcaption{color:#111}.profile{background:white;border:0}main{max-width:none;padding:0}.section,.paper,.hero{break-inside:avoid}a{color:#000}}
 
-<html xmlns="http://www.w3.org/1999/xhtml">
-
-<head>
-
-<meta charset="utf-8" />
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<meta name="generator" content="pandoc" />
-
-
-
-
-<title></title>
-
-<script src="site_libs/jquery-1.11.3/jquery.min.js"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<link href="site_libs/bootstrap-3.3.5/css/paper.min.css" rel="stylesheet" />
-<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
-<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
-<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
-<script src="site_libs/navigation-1.1/tabsets.js"></script>
-<link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
-<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
-<link href="site_libs/font-awesome-5.0.13/css/fa-svg-with-js.css" rel="stylesheet" />
-<script src="site_libs/font-awesome-5.0.13/js/fontawesome-all.min.js"></script>
-<script src="site_libs/font-awesome-5.0.13/js/fa-v4-shims.min.js"></script>
-
-<style type="text/css">code{white-space: pre;}</style>
-<style type="text/css">
-  pre:not([class]) {
-    background-color: white;
-  }
-</style>
-<script type="text/javascript">
-if (window.hljs) {
-  hljs.configure({languages: []});
-  hljs.initHighlightingOnLoad();
-  if (document.readyState && document.readyState === "complete") {
-    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
-  }
-}
-</script>
-
-
-
-<style type="text/css">
-h1 {
-  font-size: 34px;
-}
-h1.title {
-  font-size: 38px;
-}
-h2 {
-  font-size: 30px;
-}
-h3 {
-  font-size: 24px;
-}
-h4 {
-  font-size: 18px;
-}
-h5 {
-  font-size: 16px;
-}
-h6 {
-  font-size: 12px;
-}
-.table th:not([align]) {
-  text-align: left;
-}
-</style>
-
-<link rel="stylesheet" href="styles.css" type="text/css" />
-
-</head>
-
-<body>
-
-<style type = "text/css">
-.main-container {
-  max-width: 940px;
-  margin-left: auto;
-  margin-right: auto;
-}
-code {
-  color: inherit;
-  background-color: rgba(0, 0, 0, 0.04);
-}
-img {
-  max-width:100%;
-  height: auto;
-}
-.tabbed-pane {
-  padding-top: 12px;
-}
-.html-widget {
-  margin-bottom: 20px;
-}
-button.code-folding-btn:focus {
-  outline: none;
-}
-</style>
-
-
-<style type="text/css">
-/* padding for bootstrap navbar */
-body {
-  padding-top: 64px;
-  padding-bottom: 40px;
-}
-/* offset scroll position for anchor links (for fixed navbar)  */
-.section h1 {
-  padding-top: 69px;
-  margin-top: -69px;
-}
-
-.section h2 {
-  padding-top: 69px;
-  margin-top: -69px;
-}
-.section h3 {
-  padding-top: 69px;
-  margin-top: -69px;
-}
-.section h4 {
-  padding-top: 69px;
-  margin-top: -69px;
-}
-.section h5 {
-  padding-top: 69px;
-  margin-top: -69px;
-}
-.section h6 {
-  padding-top: 69px;
-  margin-top: -69px;
-}
-</style>
-
-<script>
-// manage active state of menu based on current page
-$(document).ready(function () {
-  // active menu anchor
-  href = window.location.pathname
-  href = href.substr(href.lastIndexOf('/') + 1)
-  if (href === "")
-    href = "index.html";
-  var menuAnchor = $('a[href="' + href + '"]');
-
-  // mark it active
-  menuAnchor.parent().addClass('active');
-
-  // if it's got a parent navbar menu mark it active as well
-  menuAnchor.closest('li.dropdown').addClass('active');
-});
-</script>
-
-
-<div class="container-fluid main-container">
-
-<!-- tabsets -->
-<script>
-$(document).ready(function () {
-  window.buildTabsets("TOC");
-});
-</script>
-
-<!-- code folding -->
-
-
-
-
-
-
-<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
-  <div class="container">
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar">
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-      </button>
-      <a class="navbar-brand" href="index.html">Jose A. Islas Anguiano</a>
-    </div>
-    <div id="navbar" class="navbar-collapse collapse">
-      <ul class="nav navbar-nav">
-        <li>
-  <a href="presentations.html">Presentations</a>
-</li>
-<li>
-  <a href="teaching.html">Teaching</a>
-</li>
-<li>
-  <a href="publications.html">Publications</a>
-</li>
-<li>
-  <a href="contact.html">Contact</a>
-</li>
-      </ul>
-      <ul class="nav navbar-nav navbar-right">
-        <li>
-  <a href="contact.html">
-    <span class="fa fa-envelope fa-lg"></span>
-     
-  </a>
-</li>
-<li>
-  <a>
-    <span class="fa fa-github fa-lg"></span>
-     
-  </a>
-</li>
-<li>
-  <a>
-    <span class="fa fa-twitter fa-lg"></span>
-     
-  </a>
-</li>
-      </ul>
-    </div><!--/.nav-collapse -->
-  </div><!--/.container -->
-</div><!--/.navbar -->
-
-<div class="fluid-row" id="header">
-
-
-
-
+.profile{display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"José Á. Islas","alternateName":"José Ángel Islas Anguiano","url":"https://joseaia.github.io/","jobTitle":"Mathematics faculty member","affiliation":{"@type":"CollegeOrUniversity","name":"Universidad Autónoma de Sinaloa","url":"https://www.uas.edu.mx/"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"University of North Texas"},{"@type":"CollegeOrUniversity","name":"University of Texas at El Paso"}],"sameAs":["https://orcid.org/0000-0001-5349-775X","https://github.com/JoseAIA"],"knowsAbout":["Applied probability","Optimal stopping","Secretary problems","Stochastic optimization"]}</script>
+</head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><nav aria-label="Main navigation"><a class="brand" href="index.html">José Á. Islas</a><div class="navlinks"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Resources</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a></div></nav></header><main id="main"><section class="hero" id="about">
+<div class="hero-text">
+<p class="affiliation">Universidad Autónoma de Sinaloa · Mexico</p>
+<h1>José Á. Islas<span style="white-space:nowrap">, Ph.D.</span></h1>
+<p class="lead">Applied probability &amp; optimal stopping</p>
+<p>I study the mathematics of sequential decision-making: how to select the best observation, when to stop under uncertainty, and how to establish sharp probabilistic guarantees.</p>
+<p>My research spans secretary problems, stochastic optimization, random walks and exact computational verification. I hold a permanent full-time faculty appointment at Universidad Autónoma de Sinaloa.</p>
+<div class="actions"><a class="primary" href="#publications">Explore publications</a><a class="secondary" href="mailto:islas.jose@uas.edu.mx">Get in touch</a></div>
+<div class="quicklinks"><a href="https://orcid.org/0000-0001-5349-775X">ORCID ↗</a><a href="https://github.com/JoseAIA">GitHub ↗</a><a href="https://digital.library.unt.edu/ark:/67531/metadc822812/">Ph.D. dissertation ↗</a></div>
 </div>
+<aside class="profile" aria-label="Academic profile">
 
-
-<p><link rel="stylesheet" href="styles.css" type="text/css"></p>
-<p><img src="foto.jpg" style="width:25%; border:10px solid; margin-right: 20px" align="left"></p>
-<p>I like to solve problems. My main work has been in probability but in pararell I have been working on consulting problems which require statistics and programming skills. Currently I am moving towards Data Science.</p>
-<p>I graduated from the <a href="http://http://fcfm.uas.edu.mx/portal/">Universidad Autonoma de Sinaloa (UAS)</a> with a BS in mathematics in 2006. In 2007 I started my MS at the <a href="https://www.utep.edu/science/math/">University of Texas - El Paso</a> with concentration in numerical optmization and I graduted two years later. Immediately I began working toward my PHD at <a href="https://www.math.unt.edu">University of North Texas</a>, where I worked in an extension of the classical secretary prolem (CSP) in the field of applied probability under the the advisement of <a href="http://math.unt.edu/people/pieter-allaart">Dr. Pieter Allaart</a>. I graduated in 2015 and I’m currently an assistant professor at UAS in the <a href="http://fcfm.uas.edu.mx/portal/">Physics and Mathematics</a> department.</p>
-<p>My full CV is available <a href="CV.pdf">here</a>.</p>
-
-
-
-
-</div>
-
-<script>
-
-// add bootstrap table styles to pandoc tables
-function bootstrapStylePandocTables() {
-  $('tr.header').parent('thead').parent('table').addClass('table table-condensed');
-}
-$(document).ready(function () {
-  bootstrapStylePandocTables();
-});
-
-
-</script>
-
-<!-- dynamically load mathjax for compatibility with self-contained -->
-<script>
-  (function () {
-    var script = document.createElement("script");
-    script.type = "text/javascript";
-    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
-    document.getElementsByTagName("head")[0].appendChild(script);
-  })();
-</script>
-
-</body>
-</html>
+<strong>Ph.D. in Mathematics · 2015</strong>
+<p class="profile-meta">University of North Texas<br>Advisor: Pieter C. Allaart</p>
+<hr class="profile-rule">
+<strong>Faculty · UAS</strong><p class="profile-meta">Applied probability</p><a href="mailto:islas.jose@uas.edu.mx">islas.jose@uas.edu.mx</a></aside>
+</section><section class="section" id="research"><h2>Research interests</h2><div class="areas"><div><h3>Optimal stopping &amp; best choice</h3><p>Secretary-type problems, selection of maxima and near-maxima, and exact bounds on the probability of success.</p></div><div><h3>Probability &amp; sequential decisions</h3><p>Independent observations, random walks, distributional uncertainty and decision policies with incomplete information.</p></div><div><h3>Computational mathematics</h3><p>Exact finite-instance verification, stochastic optimization and reproducible computational methods.</p></div></div><div class="feature"><div class="equation" aria-label="V sub n is at least (1 minus 1 over n) to the power n minus 1">V<sub>n</sub> ≥ (1 − 1/n)<sup>n−1</sup></div><div class="featured-copy"><p><strong>Research highlight.</strong> A sharp lower bound on the optimal probability of selecting the maximum of independent observations with known continuous distributions.</p><a href="https://doi.org/10.1017/jpr.2016.63">Allaart &amp; Islas · Journal of Applied Probability (2016) ↗</a></div></div></section><section class="section" id="publications"><div class="section-heading"><h2>Selected publications</h2><p>Peer-reviewed journal articles</p></div><article class="paper"><span class="year">2024</span><div><h3><a href="https://doi.org/10.1007/s40590-024-00608-5">Oscillation criteria for stopping near the top of a random walk</a></h3><p class="authors">José A. Islas</p><p class="venue">Boletín de la Sociedad Matemática Mexicana, 30, article 43</p><div class="paperlinks"><a href="https://doi.org/10.1007/s40590-024-00608-5">Journal</a><a href="https://arxiv.org/abs/1711.08857">arXiv</a></div></div></article>
+<article class="paper"><span class="year">2018</span><div><h3><a href="https://doi.org/10.1007/s40590-018-0209-7">A sharp bound for winning within a proportion of the maximum of a sequence</a></h3><p class="authors">José A. Islas</p><p class="venue">Boletín de la Sociedad Matemática Mexicana, 25, 737–746 (published online 2018)</p><div class="paperlinks"><a href="https://doi.org/10.1007/s40590-018-0209-7">Journal</a><a href="https://arxiv.org/abs/1709.02416">arXiv</a></div></div></article>
+<article class="paper"><span class="year">2016</span><div><h3><a href="https://doi.org/10.1017/jpr.2016.63">A sharp lower bound for choosing the maximum of an independent sequence</a></h3><p class="authors">Pieter C. Allaart and José A. Islas</p><p class="venue">Journal of Applied Probability, 53(4), 1041–1051</p><div class="paperlinks"><a href="https://doi.org/10.1017/jpr.2016.63">Journal</a><a href="https://arxiv.org/abs/1511.02211">arXiv</a></div></div></article></section><section class="section" id="preprints"><div class="section-heading"><h2>Recent preprints</h2><p>Research manuscripts available on arXiv</p></div><article class="paper"><span class="year">2026</span><div><h3><a href="https://arxiv.org/abs/2610.35600">Extending the V-sequence reduction to arbitrary independent distributions</a></h3><p class="authors">José A. Islas</p><p class="venue">arXiv:2610.35600</p><div class="paperlinks"><a href="https://arxiv.org/abs/2610.35600">arXiv</a></div></div></article>
+<article class="paper"><span class="year">2026</span><div><h3><a href="https://arxiv.org/abs/2610.26670">Convergence of the critical probabilities for stopping near the top of a random walk</a></h3><p class="authors">José Ángel Islas</p><p class="venue">arXiv:2610.26670</p><div class="paperlinks"><a href="https://arxiv.org/abs/2610.26670">arXiv</a></div></div></article>
+<article class="paper"><span class="year">2026</span><div><h3><a href="https://arxiv.org/abs/2609.11826">Strategic Interview Positioning under Uncertain Self-Rank</a></h3><p class="authors">José Á. Islas</p><p class="venue">arXiv:2609.11826</p><div class="paperlinks"><a href="https://arxiv.org/abs/2609.11826">arXiv</a></div></div></article></section><section class="section" id="projects"><h2>Research resources</h2><div class="projects"><article><h3><a href="https://joseaia.github.io/secretary-problem-site/">The Secretary Problem Site</a></h3><p>A bilingual resource on secretary problems, with mathematical proofs, interactive simulations and research references.</p><a href="https://joseaia.github.io/secretary-problem-site/">Explore the site →</a></article><article><h3><a href="https://github.com/JoseAIA/StopVerify">StopVerify</a></h3><p>Open-source research prototype for exact, reproducible finite-instance optimal stopping calculations and prophet comparisons using rational-valued independent observations.</p><a href="https://github.com/JoseAIA/StopVerify">View repository →</a></article></div></section><section class="section" id="education"><h2>Education</h2><dl class="education"><div><dt>2015</dt><dd><strong>Ph.D. in Mathematics</strong><br>University of North Texas, Denton, USA<br><a href="https://digital.library.unt.edu/ark:/67531/metadc822812/">Optimal Strategies for Stopping Near the Top of a Sequence</a></dd></div><div><dt>2009</dt><dd><strong>M.S. in Mathematics</strong><br>University of Texas at El Paso, USA<br>Numerical optimization</dd></div><div><dt>2006</dt><dd><strong>B.S. in Mathematics</strong><br>Universidad Autónoma de Sinaloa, Mexico</dd></div></dl></section><section class="section" id="teaching"><h2>Teaching and talks</h2><p>I teach mathematics, including calculus, linear algebra, probability and computational methods.</p><div class="contactlinks"><a href="teaching.html">Course materials</a><a href="presentations.html">Selected presentations</a></div></section><section class="section" id="contact"><h2>Contact</h2><p>For research collaborations and academic inquiries, please use my institutional email.</p><div class="contactlinks"><a href="mailto:islas.jose@uas.edu.mx">islas.jose@uas.edu.mx</a><a href="https://orcid.org/0000-0001-5349-775X">ORCID</a><a href="https://github.com/JoseAIA">GitHub</a><a href="https://fcfm.uas.edu.mx/index.php/planta-docente/">UAS faculty directory</a></div></section></main><footer class="footer"><span>© 2026 José Á. Islas · Universidad Autónoma de Sinaloa</span><span>Updated December 2026</span></footer></body></html>
