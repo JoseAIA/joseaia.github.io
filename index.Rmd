@@ -13,7 +13,49 @@ main{max-width:1220px;margin:auto;padding:34px 38px 0}.hero{position:relative;is
 @media(max-width:680px){nav{padding:14px 18px;gap:12px}.navlinks{gap:10px 14px}.navlinks a{font-size:12px}.navlinks a:last-child{padding:4px 8px}main{padding:17px 15px 0}.hero{border-radius:9px;display:flex;flex-direction:column;align-items:stretch;padding:28px 23px;gap:24px}.hero h1{font-size:clamp(2.4rem,9vw,3.8rem)}.affiliation{letter-spacing:.045em;font-size:11.5px}.lead{font-size:1.1rem;margin-bottom:16px}.hero-text>p:not(.affiliation):not(.lead){font-size:14.5px}.profile{display:grid;grid-template-columns:100px minmax(0,1fr);gap:4px 14px;text-align:left;padding:13px 14px;align-items:start}.profile figure{grid-row:1/6;margin:0}.profile figcaption{display:none}.profile .profile-meta{margin:0;font-size:12px}.profile .profile-rule{display:none}.profile strong{font-size:14px}.profile a{font-size:12px}.actions{margin:20px 0 16px}.quicklinks{gap:13px}.section{padding:33px 0 29px}.section h2{margin-bottom:17px}.section-heading{display:block;margin-bottom:15px}.section-heading h2{margin-bottom:5px}.areas,.projects{grid-template-columns:1fr;gap:11px}.areas>div,.projects>article{padding:19px}.feature{gap:11px;padding:19px}.feature .featured-copy{min-width:0;flex-basis:100%}.paper{grid-template-columns:42px 1fr;gap:8px;padding:16px 12px}.paper h3{font-size:1.13rem}.year{font-size:12px}.venue,.authors{font-size:13px}.education{padding:4px 13px}.education>div{grid-template-columns:48px 1fr}.footer{padding:18px 15px}.subpage{padding-top:25px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}@media print{nav,.actions,.footer{display:none}.hero{color:#111;background:white;box-shadow:none;border:1px solid #ccc}.hero h1,.hero .lead,.hero p,.hero a,.hero-text>p:not(.affiliation):not(.lead),.profile strong,.profile .profile-meta,.profile a,.profile figcaption{color:#111}.profile{background:white;border:0}main{max-width:none;padding:0}.section,.paper,.hero{break-inside:avoid}a{color:#000}}
 
-.profile{display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px}</style>
+.profile{display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px}
+.feature {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 32px;
+  align-items: center;
+  padding: 32px;
+  border: 1px solid #d0e7df;
+  border-radius: 12px;
+}
+
+.equation-panel {
+  text-align: center;
+  padding: 28px 12px;
+  background: #fff;
+  border-radius: 8px;
+  color: #0b554e;
+}
+
+.equation-panel math {
+  font-size: clamp(29px, 3vw, 44px);
+}
+
+.featured-copy h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.featured-copy p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+@media (max-width: 680px) {
+  .feature {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+  }
+}
+</style>
 <section class="hero" id="about">
 <div class="hero-text">
 <p class="affiliation">Universidad Autónoma de Sinaloa · Mexico</p>
@@ -30,7 +72,35 @@ main{max-width:1220px;margin:auto;padding:34px 38px 0}.hero{position:relative;is
 <p class="profile-meta">University of North Texas<br>Advisor: Pieter C. Allaart</p>
 <hr class="profile-rule">
 <strong>Faculty · UAS</strong><p class="profile-meta">Applied probability</p><a href="mailto:islas.jose@uas.edu.mx">islas.jose@uas.edu.mx</a></aside>
-</section><section class="section" id="research"><h2>Research interests</h2><div class="areas"><div><h3>Optimal stopping &amp; best choice</h3><p>Secretary-type problems, selection of maxima and near-maxima, and exact bounds on the probability of success.</p></div><div><h3>Probability &amp; sequential decisions</h3><p>Independent observations, random walks, distributional uncertainty and decision policies with incomplete information.</p></div><div><h3>Computational mathematics</h3><p>Exact finite-instance verification, stochastic optimization and reproducible computational methods.</p></div></div><div class="feature"><div class="equation" aria-label="V sub n is at least (1 minus 1 over n) to the power n minus 1">V<sub>n</sub> ≥ (1 − 1/n)<sup>n−1</sup></div><div class="featured-copy"><p><strong>Research highlight.</strong> A sharp lower bound on the optimal probability of selecting the maximum of independent observations with known continuous distributions.</p><a href="https://doi.org/10.1017/jpr.2016.63">Allaart &amp; Islas · Journal of Applied Probability (2016) ↗</a></div></div></section><section class="section" id="publications"><div class="section-heading"><h2>Selected publications</h2><p>Peer-reviewed journal articles</p></div><article class="paper"><span class="year">2024</span><div><h3><a href="https://doi.org/10.1007/s40590-024-00608-5">Oscillation criteria for stopping near the top of a random walk</a></h3><p class="authors">José A. Islas</p><p class="venue">Boletín de la Sociedad Matemática Mexicana, 30, article 43</p><div class="paperlinks"><a href="https://doi.org/10.1007/s40590-024-00608-5">Journal</a><a href="https://arxiv.org/abs/1711.08857">arXiv</a></div></div></article>
+</section><section class="section" id="research"><h2>Research interests</h2><div class="areas"><div><h3>Optimal stopping &amp; best choice</h3><p>Secretary-type problems, selection of maxima and near-maxima, and exact bounds on the probability of success.</p></div><div><h3>Probability &amp; sequential decisions</h3><p>Independent observations, random walks, distributional uncertainty and decision policies with incomplete information.</p></div><div><h3>Computational mathematics</h3><p>Exact finite-instance verification, stochastic optimization and reproducible computational methods.</p></div></div>
+<div class="feature">
+  <div class="equation-panel">
+    <math display="block">
+      <msub><mi>V</mi><mi>n</mi></msub>
+      <mo>≥</mo>
+      <msup>
+        <mrow>
+          <mo stretchy="true">(</mo>
+          <mn>1</mn><mo>−</mo>
+          <mfrac><mn>1</mn><mi>n</mi></mfrac>
+          <mo stretchy="true">)</mo>
+        </mrow>
+        <mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow>
+      </msup>
+    </math>
+  </div>
+  <div class="featured-copy">
+    <h3>A sharp bound for best-choice problems</h3>
+    <p>For independent observations with known continuous
+    distributions, V<sub>n</sub> is the optimal probability
+    of selecting the overall maximum. This lower bound
+    is sharp.</p>
+    <a href="https://doi.org/10.1017/jpr.2016.63">
+      Allaart &amp; Islas · Journal of Applied Probability (2016) ↗
+    </a>
+  </div>
+</div>
+</section><section class="section" id="publications"><div class="section-heading"><h2>Selected publications</h2><p>Peer-reviewed journal articles</p></div><article class="paper"><span class="year">2024</span><div><h3><a href="https://doi.org/10.1007/s40590-024-00608-5">Oscillation criteria for stopping near the top of a random walk</a></h3><p class="authors">José A. Islas</p><p class="venue">Boletín de la Sociedad Matemática Mexicana, 30, article 43</p><div class="paperlinks"><a href="https://doi.org/10.1007/s40590-024-00608-5">Journal</a><a href="https://arxiv.org/abs/1711.08857">arXiv</a></div></div></article>
 <article class="paper"><span class="year">2018</span><div><h3><a href="https://doi.org/10.1007/s40590-018-0209-7">A sharp bound for winning within a proportion of the maximum of a sequence</a></h3><p class="authors">José A. Islas</p><p class="venue">Boletín de la Sociedad Matemática Mexicana, 25, 737–746 (published online 2018)</p><div class="paperlinks"><a href="https://doi.org/10.1007/s40590-018-0209-7">Journal</a><a href="https://arxiv.org/abs/1709.02416">arXiv</a></div></div></article>
 <article class="paper"><span class="year">2016</span><div><h3><a href="https://doi.org/10.1017/jpr.2016.63">A sharp lower bound for choosing the maximum of an independent sequence</a></h3><p class="authors">Pieter C. Allaart and José A. Islas</p><p class="venue">Journal of Applied Probability, 53(4), 1041–1051</p><div class="paperlinks"><a href="https://doi.org/10.1017/jpr.2016.63">Journal</a><a href="https://arxiv.org/abs/1511.02211">arXiv</a></div></div></article></section><section class="section" id="preprints"><div class="section-heading"><h2>Recent preprints</h2><p>Research manuscripts available on arXiv</p></div><article class="paper"><span class="year">2026</span><div><h3><a href="https://arxiv.org/abs/2610.35600">Extending the V-sequence reduction to arbitrary independent distributions</a></h3><p class="authors">José A. Islas</p><p class="venue">arXiv:2610.35600</p><div class="paperlinks"><a href="https://arxiv.org/abs/2610.35600">arXiv</a></div></div></article>
 <article class="paper"><span class="year">2026</span><div><h3><a href="https://arxiv.org/abs/2610.26670">Convergence of the critical probabilities for stopping near the top of a random walk</a></h3><p class="authors">José Ángel Islas</p><p class="venue">arXiv:2610.26670</p><div class="paperlinks"><a href="https://arxiv.org/abs/2610.26670">arXiv</a></div></div></article>
